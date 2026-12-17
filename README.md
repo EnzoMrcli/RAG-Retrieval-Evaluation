@@ -1,17 +1,17 @@
-# 🔎 Évaluer la recherche documentaire d’un assistant
+# 🔎 Evaluating Document Retrieval for an AI Assistant
 
-**Alternance · Recherche sémantique · RAG**
+**Engineering Apprenticeship · Semantic Search · RAG**
 
-Si un assistant reçoit un passage hors sujet, même une réponse bien écrite peut manquer la question. Comment évaluer la sélection des extraits ?
+If an assistant receives an irrelevant passage, even a well-written answer can miss the question. How can we evaluate which passages the system retrieves?
 
-## Ma contribution
+## My Contribution
 
-J’ai comparé des modèles de représentation du texte pour étudier la pertinence des passages retrouvés dans une base documentaire.
+I compared text embedding models to assess the relevance of passages retrieved from a document collection.
 
-## Exemple fictif
+## Fictional Example
 
-Une personne demande « Comment décaler ma réservation ? ». Entre une page sur les annulations et un paragraphe sur les changements de date, c’est le second extrait que le moteur devrait privilégier.
+Someone asks, “How can I change my booking date?” If the collection contains a page about cancellations and a passage on changing dates, the retrieval system should prioritize the latter.
 
 ---
 
-[Enzo Marcelli](https://github.com/EnzoMrcli) · Présentation sans code source ni données internes.
+[Enzo Marcelli](https://github.com/EnzoMrcli) · Project overview with no source code or internal data.
